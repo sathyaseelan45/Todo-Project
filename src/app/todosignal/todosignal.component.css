@@ -1,0 +1,7 @@
+.edit-icon {
+  visibility: hidden;
+  transition: visibility 0.6s ease-in-out;
+}
+.task-title:hover .edit-icon{
+    visibility: visible;
+}

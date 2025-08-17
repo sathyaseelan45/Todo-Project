@@ -1,0 +1,26 @@
+<div class="container d-flex justify-content-center mt-5">
+    <div class="row">
+        <div class="col">
+            <form action="" (ngSubmit)="addtask()">
+                <div class="d-flex">
+                    <input class="form-control" name="task" type="text" placeholder="Enter the task" [(ngModel)]="task" required>
+                    <button class="btn btn-primary rounded ms-1 w-50" type="submit"> Add Task
+                    </button>
+                </div>
+            </form>
+    
+
+            <ul class="list-group mt-2">
+                <li class="list-group-item d-flex justify-content-between align-items-center mt-2 border border-2" *ngFor="let item of tasklist; let i=index">
+                   <div class="d-flex align-content-center">
+                    <input type="checkbox" class="form-check-input" [checked]="item.done" (change)="toggledone(i)">
+                    <span class="ms-2" [ngClass]="{'text-decoration-line-through':item.done}">
+                        {{item.title}}
+                    </span>
+                   </div>
+                   <button class="btn rounded border border-0" type="submit" (click)="deletetask(i)">❌</button>
+                </li>
+            </ul>
+        </div>
+    </div>
+</div>
