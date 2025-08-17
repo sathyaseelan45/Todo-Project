@@ -1,6 +1,6 @@
 {
   "hosting": {
-    "public": "public",
+    "public": "dist/todolist/browser",
     "ignore": [
       "firebase.json",
       "**/.*",
